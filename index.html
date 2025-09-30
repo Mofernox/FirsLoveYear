@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Vitória</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./src/style/style.css">
+</head>
+<body>
+    
+    <div id="loading-screen">
+        <svg class="sunflower-loader" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="15" fill="#5C3D0A"/>
+            <path d="M50,0 A50,50 0 0,1 75,6.7 L65,22 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 93.3,25 L78,35 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 100,50 L75,50 A25,25 0 0,0 50,25 Z" fill="#FFB300"/>
+            <path d="M50,0 A50,50 0 0,1 93.3,75 L78,65 A25,25 0 0,0 50,25 Z" fill="#FFB300"/>
+            <path d="M50,0 A50,50 0 0,1 75,93.3 L65,78 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 50,100 L50,75 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 25,93.3 L35,78 A25,25 0 0,0 50,25 Z" fill="#FFD54F"/>
+            <path d="M50,0 A50,50 0 0,1 6.7,75 L22,65 A25,25 0 0,0 50,25 Z" fill="#FFD54F"/>
+            <path d="M50,0 A50,50 0 0,1 0,50 L25,50 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 6.7,25 L22,35 A25,25 0 0,0 50,25 Z" fill="#FFC107"/>
+            <path d="M50,0 A50,50 0 0,1 25,6.7 L35,22 A25,25 0 0,0 50,25 Z" fill="#FFD54F"/>
+        </svg>
+
+        <div class="loading-bar-container">
+            <div id="loading-bar"></div>
+        </div>
+        <span id="loading-percentage">0%</span>
+    </div>
+
+    <div class="bee-container"></div>
+
+    <div class="cursor-brush"></div>
+
+    <header class="hero-section">
+        <video playsinline autoplay muted loop class="hero-video">
+            <source src="./src/assets/videos/sunflower.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos.
+        </video>
+
+        <div class="hero-text">
+            <h1>Para Vitória</h1>
+            <p>O AMOR DA MINHA VIDA</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="historia" class="container">
+
+            <div class="title-container fade-in">
+                <div class="brush-stroke"></div>
+                <h2 class="section-title">Nossa História Florescendo</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>O Começo <br><span class="data">23/06/24</span></h3>
+                        <p>Quem diria que sempre estavamos tão perto e a gente nem imaginava tudo que iriamos viver juntos.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>Pedido de namoro  <br><span class="data">21/10/24</span></h3>
+                        <p>Quando te pedi em namoro, pensei muito sobre você ser a mulher que eu queria para o meu futuro, melhor escolha que fiz na minha vida!</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>Primeira Viagem <br><span class="data">30/12/2024</span></h3>
+                        <p>Primeira viagem que fizemos juntos, foi um momento muito especial, mesmo tendo nossas disavenças foi íncrivel ter viajado com você.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>Dia dos Namorados <br><span class="data">12/06/2025</span></h3>
+                        <p>Nosso primeiro ano de muitos comemorando o dia dos namorados!</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>1° Ano Juntos <br><span class="data">12/06/2025</span></h3>
+                        <p>Nosso primeiro ano de muitos comemorando o dia dos namorados!</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-content">
+                        <h3>Próximo? <br><span class="data">xx/xx/xxxx</span></h3>
+                        <p>...</p>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="motivos" class="container">
+            <div class="title-container fade-in">
+                <div class="brush-stroke"></div>
+                <h2 class="section-title">Como um Girassol, Você...</h2>
+            </div>
+            <div class="motivos-grid">
+                <div class="motivo-card fade-in">
+                    <h3>Ilumina Tudo</h3>
+                    <p>Sua luz não só me guia, ela me transforma e transforma qualquer sombra em um lugar mais quente e feliz.</p>
+                </div>
+                <div class="motivo-card fade-in">
+                    <h3>É Pura Alegria</h3>
+                    <p>Sua energia é a cor mais viva na paleta dos meus dias, contagiando tudo ao meu redor, seus olhos brilhantes me olhando alegra o meu dia.</p>
+                </div>
+                <div class="motivo-card fade-in">
+                    <h3>É Meu Norte</h3>
+                    <p>Mesmo nos dias mais difíceis, estressado, triste, magoado, meu coração se vira instintivamente na sua direção, buscando seu amor, calor e paz, sendo a única coisa que eu quero naquele momento.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="container">
+            <div class="title-container fade-in">
+                <div class="brush-stroke"></div>
+                <h2 class="section-title">Nosso Mosaico de Memórias</h2>
+            </div>
+            <p class="subtitle fade-in">Fragmentos dos nossos melhores momentos, espalhados como uma obra de arte.</p>
+             <div class="masonry-gallery">
+                <img src="./src/assets/VV/trio.jpg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/cosplay.jpg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/vet.jpeg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/delicia.jpeg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/show.jpeg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/trator.jpeg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/Vivaca.jpg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/vifesta.jpg" alt="Foto de nós dois" class="fade-in">
+                <img src="./src/assets/VV/vicrianca.jpg" alt="Foto de nós dois" class="fade-in">
+             </div>
+        </section>
+
+        <section id="carta">
+            <div class="container carta-content fade-in">
+                 <h3 class="letter-title">Para o amor da minha vida...</h3>
+                <p>Meu amor,<p>
+                <p>
+                    <br>Hoje, 19 de outubro, comemoramos um ano juntos. E por mais que as palavras tentem, eu sei que nunca vão ser suficientes para expressar tudo o que eu sinto por você. 
+                    Mas mesmo assim eu quero tentar, porque o que a gente vive merece ser celebrado em cada detalhe.<br><br>
+
+                    Há exatamente um ano, minha vida ganhou uma nova cor. Você chegou trazendo luz, paz e um sentimento tão intenso que me transformou por dentro. 
+                    Um ano pode parecer pouco para alguns, mas para mim, foi tempo suficiente para eu ter a certeza de que encontrei o amor da minha vida.<br><br>
+
+                    Nesse tempo, compartilhamos risadas que melhoraram o meu dia, abraços que acalmaram minhas inseguranças, preocupações, e olhares que disseram muito mais do que mil 
+                    palavras poderiam dizer. Cada momento ao seu lado, desde os mais simples até os mais inesquecíveis, é um tesouro que eu guardo no coração com todo carinho do mundo.<br><br>
+
+                    Eu amo a forma como você me completa, como me entende sem que eu precise falar nada, como me inspira a ser alguém melhor todos os dias. Amo seu jeito único, sua voz, 
+                    seu sorriso, seu carinho e até suas manias porque tudo isso faz parte da pessoa incrível que você é.<br><br>
+
+                    Com você, aprendi que amor é parceria, é cuidado, é respeito. É estar junto nas vitórias e também nos dias difíceis, é segurar a mão e dizer “eu estou aqui” mesmo quando 
+                    o mundo parece pesado. É saber que, com você, qualquer lugar vira lar.<br><br>
+
+                    Esse um ano é só o começo da nossa história. Eu sonho em viver muitos outros ao seu lado, multiplicando lembranças, conquistando nossos objetivos e construindo uma vida 
+                    onde o amor seja sempre a base de tudo. Eu quero estar com você em cada passo, em cada escolha, em cada novo capítulo que a vida escrever para nós.<br><br>
+
+                    Obrigada por ser quem você é: Minha parceira, meu porto seguro, meu abrigo, amor da minha vida e minha princesa. Eu sou grato por cada instante, cada palavra, cada gesto. 
+                    E prometo sempre cuidar de você, valorizar você e fazer o possível para te fazer feliz, porque é isso que você merece.<br><br>
+
+                    Feliz primeiro ano, meu amor! Que venham muitos e muitos outros, porque ao seu lado eu descobri que para sempre pode ser real. Te amo infinitamente, hoje e sempre. ❤️❤️💕✨<br>
+                    <br>
+                    <a href="https://drive.google.com/file/d/1DEn9mGNJdJqOKH5Q0eGWPGV5Znrw1Vvx/view?usp=drive_link" target="_blank">Alguns de nossos momentos</a>
+
+                </p>
+                
+                <p class="signature">Com todo o meu amor,<br>Vitor Ramos</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com <span class="sunflower">🌻</span> e todo o meu coração para você.</p>
+        <p>Feliz Dia dos Namorados! 12 de Junho de 2025</p>
+    </footer>
+
+    <script src="./src/script/script.js"></script>
+</body>
+</html>
